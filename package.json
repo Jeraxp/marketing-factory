@@ -1,0 +1,26 @@
+{
+  "name": "taskdun_mvp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "create_taskdun_pitch_deck.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jeraxp/marketing-factory.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Jeraxp/marketing-factory/issues"
+  },
+  "homepage": "https://github.com/Jeraxp/marketing-factory#readme",
+  "dependencies": {
+    "facebook-nodejs-business-sdk": "^24.0.1",
+    "node": "^22.22.1",
+    "pptxgenjs": "^4.0.1"
+  }
+}

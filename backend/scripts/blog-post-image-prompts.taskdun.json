@@ -1,0 +1,65 @@
+[
+  {
+    "id": "01",
+    "slug": "ia-generativa-multimodal",
+    "title": "IA Generativa Multimodal",
+    "style": "cinematic, ultra-detailed, premium tech editorial",
+    "prompt": "Cinematic scene inside a modern creative office at dusk. A strategist typing on a laptop while multiple translucent holographic android assistants around the desk are simultaneously doing specialized tasks: one designing UI wireframes, one writing copy, one mapping process flows, one analyzing charts. Blue-cyan neon accents, volumetric light beams, depth of field, realistic materials, high contrast, premium deep-tech mood. No visible logos, no watermark, no text in image."
+  },
+  {
+    "id": "02",
+    "slug": "neuromarketing-emotion-ai",
+    "title": "Neuromarketing and Emotion AI",
+    "style": "cinematic, emotional realism, human-centered future tech",
+    "prompt": "A realistic cinematic portrait of a man with a clear expression of relief and confidence in a clean office environment. In front of him, a friendly humanoid-cybernetic AI assistant appears through a smartphone interface, giving a subtle thumbs-up gesture and a warm eye expression. The mood should convey trust, empathy, and emotional reassurance. Soft key light, rich shadows, premium color grading, no text, no logos."
+  },
+  {
+    "id": "03",
+    "slug": "concierges-ia-rag",
+    "title": "Concierges IA and RAG",
+    "style": "stylized anime-inspired illustration, elegant, empathetic",
+    "prompt": "First-person perspective of a red carpet leading to a sophisticated company entrance. At the side of the entrance stands an elegant female concierge in executive attire, smiling and welcoming the visitor with an open-hand gesture. The scene should feel warm, premium, and highly empathetic. Visual language: anime-inspired but polished and professional, soft cinematic lighting, refined details, no text or logos."
+  },
+  {
+    "id": "04",
+    "slug": "hiper-personalizacao",
+    "title": "Hiper-Personalizacao",
+    "style": "realistic futuristic cinematic concept art",
+    "prompt": "A futuristic engineering lab where a precision engineer is fitting a custom cyber-armor on a soldier, piece by piece, with holographic measurements projected around them. The armor looks tailor-made and adaptive, emphasizing personalization and exact fit. Metallic textures, controlled dramatic lighting, high realism, teal-blue accents, no text, no logos."
+  },
+  {
+    "id": "05",
+    "slug": "seo-era-sge",
+    "title": "SEO na Era SGE",
+    "style": "creative 3D cartoon, split-scene narrative",
+    "prompt": "A split-scene 3D cartoon composition showing before and after. Left side: a person alone in a large library searching for a book manually, looking tired. Right side: the same library with several friendly android assistants quickly finding books and bringing them while the person calmly talks to one AI guide. Clear contrast between effort and amplified efficiency. Bright but tasteful colors, modern 3D cartoon render, no text."
+  },
+  {
+    "id": "06",
+    "slug": "analytics-preditivo",
+    "title": "Analytics Preditivo",
+    "style": "cinematic high-impact sci-fi realism",
+    "prompt": "A glowing tesseract suspended in a dark futuristic chamber, emitting energetic geometric light. Inside or intersecting the tesseract is a realistic human hand holding a credit card, symbolizing predictive revenue intelligence. Powerful contrast, electric cyan and amber highlights, dramatic atmosphere, high-end cinematic render, no text, no logos."
+  },
+  {
+    "id": "07",
+    "slug": "automacao-vendas-spin",
+    "title": "Automacao de Vendas SPIN",
+    "style": "vintage retro-futuristic illustration, 1950s aesthetic",
+    "prompt": "A 1950s-style car dealership scene with period-correct design, furniture, and clothing. A retro robot salesperson with polished chrome and friendly posture is presenting a car to a classic family (parents and child), as if conducting a consultative sales conversation. Warm retro lighting, nostalgic palette, stylized but detailed, no text, no logos."
+  },
+  {
+    "id": "08",
+    "slug": "etica-dados-privacidade",
+    "title": "Etica de Dados e Privacidade",
+    "style": "cinematic dramatic realism",
+    "prompt": "A massive bank vault door with thick reinforced steel is being sealed by advanced AI-controlled robotic mechanisms. The composition should communicate maximum security, trust, and data protection at institutional scale. Dramatic lighting, heavy industrial details, premium deep-tech tone, no text, no logos."
+  },
+  {
+    "id": "09",
+    "slug": "midia-paga-programatica",
+    "title": "Midia Paga Programatica",
+    "style": "realistic advertising photography",
+    "prompt": "A roadside billboard at golden hour in a realistic highway environment. The billboard is empty and ready for campaign placement, with subtle visual cues of wasted spend (for example torn flyers on the ground and an abandoned ad mockup near the shoulder). Should communicate inefficiency of untargeted media buying without any readable words on the billboard itself. High realism, no logos, no text."
+  }
+]

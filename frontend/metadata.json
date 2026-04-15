@@ -1,0 +1,8 @@
+{
+  "name": "Taskdun Marketing PRO",
+  "description": "Sistema de gestão estratégica Taskdun - Hangar de operações digitais.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

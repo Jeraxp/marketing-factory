@@ -1,0 +1,37 @@
+1. História do Negócio
+A marca é Taskdun. Nasceu da frustração real do nosso fundador, Jera — um marketeiro com 19 anos de experiência que viu de perto o abismo entre quem precisa de marketing e quem pode pagar por ele. O negócio existe porque pequenas e médias empresas no Brasil gastam fortunas com agências que entregam posts bonitos sem estratégia, ou tentam fazer sozinhas e afundam no operacional. A Taskdun existe há quase 2 anos em desenvolvimento e validação, com um conceito que não existia antes: uma fábrica de campanhas de marketing de alto nível operada por inteligência artificial orquestrada, onde o empresário paga uma fração do que pagaria a uma agência e recebe mais do que a maioria delas entrega.
+
+2. Dor Original Validada
+A Taskdun resolve o gargalo mais caro do marketing para PMEs: a estratégia. O empresário sabe que precisa de marketing, mas não tem R$ 3.000 a R$ 15.000 por mês para uma agência, nem tempo para aprender copywriting, branding, funil e mídia paga. A Taskdun entrega em minutos o que uma agência leva semanas: um plano estratégico completo com posicionamento de marca, identidade visual, textos persuasivos, chatbot de captação e landing page — tudo pronto para rodar campanha. O valor está na velocidade com profundidade: não é template genérico, é estratégia personalizada para aquele negócio específico, por um custo abaixo de R$ 400.
+
+3. Sonho Grande
+Ser a plataforma que democratizou o marketing estratégico no Brasil e na América Latina. Que qualquer empreendedor, do dono de uma clínica ao prestador de serviço autônomo, consiga competir com empresas que têm departamento de marketing inteiro — usando a Taskdun como seu time de especialistas sob demanda. O sonho é que "fazer marketing de verdade" deixe de ser privilégio de quem tem orçamento grande e vire acessível para quem tem coragem de empreender.
+
+4. Falha do Mercado
+O mercado de ferramentas de IA para marketing vende "automação" que na prática é superficialidade empacotada. São wrappers de GPT que geram textos genéricos, sem metodologia, sem base estratégica, sem entender o negócio do cliente. Prometem "crie seu marketing em 5 minutos" e entregam copys que poderiam ser de qualquer empresa. Pior: agências que cobram caro também caíram nessa — usam IA por baixo dos panos para entregar mais rápido, mas sem a curadoria estratégica que justificaria o preço. O resultado é que o empresário gasta dinheiro e não vê retorno, aumentando a desconfiança com tudo que envolve "IA + marketing".
+
+5. Filtro Ouro
+"Você já investiu em marketing e sentiu que não teve retorno proporcional ao que pagou?"
+Se a resposta for sim, esse é nosso cliente. Ele já sabe que precisa de marketing, já tentou, já se frustrou com o custo ou com resultados medíocres. Está pronto para uma solução que entregue resultado real sem o peso do investimento tradicional.
+
+6. Barreiras
+Três barreiras principais: (1) Ceticismo com IA — o empresário ouviu tantas promessas de "IA que faz tudo" que virou descrente. Precisa ver pra acreditar. (2) Nível de consciência baixo — muitos PMEs ainda acham que marketing é "postar todo dia no Instagram" e não entendem o que é estratégia, posicionamento ou funil. (3) Comparação com gratuito — o ChatGPT é grátis e o empresário pensa "por que pagar se eu posso pedir pro ChatGPT?", sem entender que a Taskdun tem metodologia, base RAG, agentes especializados e uma orquestração que o prompt solitário jamais replicaria.
+
+7. Sinais de Compra
+Quando o empresário começa a perguntar sobre a personalização: "mas isso é feito pro meu negócio mesmo ou é genérico?" — significa que ele já viu valor e está validando se é real. Outro sinal forte: quando pergunta sobre a landing page e o chatbot — ele já está pensando no uso prático, não na teoria. E o sinal mais quente: quando compartilha o resultado do P.E.N.S.E. com um sócio ou funcionário pedindo opinião — ele já comprou emocionalmente, só precisa de validação social.
+
+8. Elemento Disruptivo — Promessa
+"Sua próxima campanha de marketing inteira — estratégia, marca, textos, chatbot e landing page — pronta em minutos, não em semanas e custando 10 vezes menos".
+
+9. Elemento Disruptivo — Mecanismo
+A Taskdun opera com uma orquestração de 3 agentes de IA especializados que trabalham em sequência como um time de elite: o Dunner (estrategista) analisa o negócio e cria um plano de neuromarketing exclusivo, o Taskelangelo (designer) traduz a estratégia em identidade visual e imagens, e o NEXUS (construtor) monta o chatbot de captação e a landing page com tudo instalado. Cada agente tem base de conhecimento RAG com metodologias validadas em clientes reais, treinados com literatura de marketing, copywriting e behavioral science. Não é um modelo genérico respondendo perguntas — são especialistas sincronizados entregando um pacote completo em menos de 5 minutos, a um custo real muito baixo que nos permite cobrar um valor que qualquer empresário pode pagar.
+
+10. KPI de Sucesso
+O indicativo mais forte é a taxa de completude: quando o usuário termina o Task Mapping e recebe o P.E.N.S.E. completo, a reação é de surpresa com a profundidade. Em testes de validação, 100% dos usuários que viram o resultado disseram que a entrega superou suas expectativas comparado ao que já receberam de agências. Outro KPI é o custo por entrega — mantemos abaixo de US$ 1,20 por campanha completa, o que viabiliza escala com margem saudável mesmo com ticket baixo.
+
+11. Objeção Principal
+"Será que uma IA consegue entender o meu negócio de verdade?" — é a objeção número um. O empresário tem medo de receber algo genérico. A resposta é o próprio produto: quando ele vê o P.E.N.S.E. com referências ao SEU mercado, às SUAS barreiras, ao SEU diferencial, a objeção cai. Mas ele precisa ver antes de acreditar — por isso a primeira campanha gratuita é estratégica: elimina o risco e deixa o resultado falar.
+
+12. Objetivo da Campanha — Captar leads
+13. Orçamento Diário — R$ 100
+14. Logo — Não, ainda não tenho logo

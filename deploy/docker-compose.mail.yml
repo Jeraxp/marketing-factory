@@ -1,0 +1,33 @@
+name: taskdun-mail
+
+services:
+  mailserver:
+    image: ghcr.io/docker-mailserver/docker-mailserver:latest
+    container_name: taskdun-mailserver-1
+    hostname: mail.taskdun.com.br
+    env_file:
+      - ./mailserver.env
+    ports:
+      - "25:25"
+      - "465:465"
+      - "587:587"
+      - "993:993"
+    volumes:
+      - ./mailserver/mail-data/:/var/mail/
+      - ./mailserver/mail-state/:/var/mail-state/
+      - ./mailserver/mail-logs/:/var/log/mail/
+      - ./mailserver/config/:/tmp/docker-mailserver/
+      - /etc/localtime:/etc/localtime:ro
+    restart: unless-stopped
+    stop_grace_period: 1m
+    healthcheck:
+      test: "ss --listening --ipv4 --tcp | grep --silent ':smtp' || exit 1"
+      timeout: 3s
+      retries: 0
+    networks:
+      - web
+
+networks:
+  web:
+    external: true
+    name: taskdun_web

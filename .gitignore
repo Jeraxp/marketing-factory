@@ -1,0 +1,128 @@
+# Dependencies
+**/node_modules
+**/.pnp
+.pnp.js
+**/.venv/
+**/venv/
+**/__pycache__/
+**/*.pyc
+
+# Testing
+**/coverage
+
+# Production
+**/build
+**/dist
+
+# Misc
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+**/.env
+**/.env.local
+**/.env.development.local
+**/.env.test.local
+**/.env.production.local
+**/.env.taila
+**/.env.taila.local
+*.tmp
+.tmp_*.env
+.tmp_*.json
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Editor directories and files
+.idea
+.vscode
+**/.vs/
+*.suo
+*.ntvs
+*.njsproj
+*.sln
+*.sw?
+
+# OS Generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Taskdun specific
+*.zip
+*.rar
+*.7z
+*.tgz
+*.tar.gz
+.gemini/
+.agent/
+.claude/
+.sfcodestudio/
+.windsurf/
+brain/
+backups/
+_archive/
+_deprecated/
+typebot-export-*.json
+*.pem
+cto_ed25519
+cto_ed25519.pub
+
+# Credentials / secrets em texto plano (NUNCA comitar)
+token*.txt
+*token*.txt
+*secret*.txt
+meta-app-secret*
+**/meta-app-secret*
+**/token*meta*
+Task_Meta_Analyst/CREATE_AD_CAMPAIGN_SAMPLE_CODE.js
+CREATE_AD_CAMPAIGN_SAMPLE_CODE.js
+**/CREATE_AD_CAMPAIGN_SAMPLE_CODE.js
+meta-app-secret.txt
+passwords_dk.txt
+token api meta.txt
+xAI API.txt
+xai-*.txt
+*.pem
+*.key
+credentials/
+tmp/
+data/
+backend/data/
+backend/outputs/
+backend/resultados_simbiose/
+backend/backend_live.log
+backend/startup*.log
+backend/test*.log
+backend/*debug*.json
+backend/graal-result.txt
+backend/Typebot Senhas e API.txt
+debug-*.json
+PENSE-USER.json
+simbiose-complete-*.json
+typebot-export-*.json
+rag_bases/
+solutions/
+legado_projeto_geral/
+frontendview/
+website/
+taila_arquivos_apoio/
+pitch_assets/
+*.code-workspace
+
+# Keep safe templates committed
+!.env.fillme
+!.env.template
+!**/.env.fillme
+!**/.env.template
+!**/.env.openai.fillme
+!**/.env.taila.fillme

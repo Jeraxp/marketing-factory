@@ -1,0 +1,66 @@
+{
+    "tvid": {
+        "data": {
+            "parte_i_filosofia_visual": {
+                "conceito_central": "Precisão Suíça em Cada Pixel. Design que transmite solidez institucional e competência científica através de elementos visuais meticulosamente calculados.",
+                "metafora_visual": "Cofre-Forte Suíço: A fusão perfeita entre segurança absoluta e precisão relojoeira. Cada elemento visual ecoa a sensação de estar dentro de uma instituição financeira de elite em Zurique."
+            },
+            "parte_ii_pilares_identidade": {
+                "paleta_cores": {
+                    "base": {
+                        "hex": "#1B2B44",
+                        "nome": "Azul Cofre-Forte",
+                        "uso": "Cor dominante para fundos, transmitindo profundidade institucional e confiabilidade (Heller)"
+                    },
+                    "informacao": {
+                        "hex": "#E5E9F0",
+                        "nome": "Platina Premium",
+                        "uso": "Textos principais e dados, oferecendo máxima legibilidade com elegância (Lupton)"
+                    },
+                    "hierarquia": {
+                        "hex": "#B8995F",
+                        "nome": "Dourado Institucional",
+                        "uso": "Títulos e elementos de destaque, evocando premium sem ostentação (Heller)"
+                    },
+                    "acao": {
+                        "hex": "#2E5C8A",
+                        "nome": "Azul Executivo",
+                        "uso": "CTAs e elementos interativos, inspirado em private banking (Norman)"
+                    },
+                    "alerta": {
+                        "hex": "#A3824F",
+                        "nome": "Âmbar Noble",
+                        "uso": "Alertas e destaques urgentes, mais sutil que vermelho tradicional"
+                    }
+                },
+                "tipografia": {
+                    "fonte_principal": {
+                        "familia": "Gotham",
+                        "pesos": [
+                            "400",
+                            "500",
+                            "700"
+                        ],
+                        "uso_titulos": "Gotham Bold 700 para títulos, tracking -10, sempre em caixa alta",
+                        "uso_corpo": "Gotham Book 400 para texto corrido, leading 150% para máxima legibilidade"
+                    },
+                    "hierarquia_poder": "Gotham domina toda comunicação. Headlines sempre em Bold 700, subtítulos em Medium 500, corpo em Book 400. Nunca misturar com outras famílias para manter autoridade institucional."
+                }
+            },
+            "parte_iii_arquitetura_experiencia": {
+                "principios_layout": {
+                    "grid": "Grid base 8px seguindo Müller-Brockmann para precisão matemática",
+                    "composicao": "Layout simétrico e centrado, inspirado em relatórios bancários suíços. Margens generosas (mínimo 64px) para criar sensação de exclusividade"
+                },
+                "componentes": {
+                    "botoes": {
+                        "tipo": "Primário (sólido #2E5C8A), Secundário (outline #B8995F), Terciário (ghost #E5E9F0)",
+                        "coloracao": "Sempre monocromático dentro da família de azuis/dourados",
+                        "formato": "Bordas levemente arredondadas (4px), sombra sutil para profundidade"
+                    },
+                    "estilo_elementos": "Cards com moldura dourada sutil (1px #B8995F), backgrounds em gradientes suaves do azul base, ícones monocromáticos em dourado institucional"
+                }
+            }
+        }
+    }
+}

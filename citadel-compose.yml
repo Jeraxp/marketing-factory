@@ -1,0 +1,81 @@
+services:
+  # ========== NGINX PROXY MANAGER ==========
+  nginx-proxy-manager:
+    image: jc21/nginx-proxy-manager:latest
+    restart: always
+    ports:
+      - '80:80'
+      - '443:443'
+      - '81:81'
+    volumes:
+      - npm_data:/data
+      - npm_letsencrypt:/etc/letsencrypt
+
+  # ========== TYPEBOT ==========
+  typebot-builder:
+    image: baptistearno/typebot-builder:latest
+    restart: always
+    ports:
+      - '8080:3000'
+    environment:
+      - DATABASE_URL=postgresql://typebot:typebot123@typebot-db:5432/typebot
+      - NEXTAUTH_URL=http://typebot.taskdun.com.br
+      - NEXT_PUBLIC_VIEWER_URL=http://bot.taskdun.com.br
+      - ENCRYPTION_SECRET=a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6
+      - ADMIN_EMAIL=jera.souto@outlook.com
+    depends_on:
+      - typebot-db
+
+  typebot-viewer:
+    image: baptistearno/typebot-viewer:latest
+    restart: always
+    ports:
+      - '8081:3000'
+    environment:
+      - DATABASE_URL=postgresql://typebot:typebot123@typebot-db:5432/typebot
+      - NEXTAUTH_URL=http://typebot.taskdun.com.br
+      - NEXT_PUBLIC_VIEWER_URL=http://bot.taskdun.com.br
+      - ENCRYPTION_SECRET=a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6
+
+  typebot-db:
+    image: postgres:14-alpine
+    restart: always
+    volumes:
+      - typebot_db_data:/var/lib/postgresql/data
+    environment:
+      - POSTGRES_DB=typebot
+      - POSTGRES_USER=typebot
+      - POSTGRES_PASSWORD=typebot123
+
+  # ========== N8N ==========
+  n8n:
+    image: n8nio/n8n:latest
+    restart: always
+    ports:
+      - '5678:5678'
+    environment:
+      - N8N_BASIC_AUTH_ACTIVE=true
+      - N8N_BASIC_AUTH_USER=admin
+      - N8N_BASIC_AUTH_PASSWORD=taskdun2026
+      - N8N_SECURE_COOKIE=false
+      - WEBHOOK_URL=http://n8n.taskdun.com.br/
+    volumes:
+      - n8n_data:/home/node/.n8n
+
+  # ========== EVOLUTION API ==========
+  evolution:
+    image: atendai/evolution-api:latest
+    restart: always
+    ports:
+      - '8084:8080'
+    environment:
+      - AUTHENTICATION_API_KEY=taskdun-evolution-key-2026
+    volumes:
+      - evolution_data:/evolution/instances
+
+volumes:
+  npm_data:
+  npm_letsencrypt:
+  typebot_db_data:
+  n8n_data:
+  evolution_data:

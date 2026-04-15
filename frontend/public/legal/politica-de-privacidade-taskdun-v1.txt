@@ -1,0 +1,37 @@
+POLITICA DE PRIVACIDADE - TASKDUN
+Versao: 2026-02-14
+
+1. OBJETIVO
+Esta Politica explica como a Taskdun coleta, utiliza, armazena e protege dados pessoais no contexto de uso da plataforma.
+
+2. DADOS COLETADOS
+Podemos coletar dados cadastrais (nome, email, empresa, documento), dados de uso da plataforma, registros tecnicos (IP, user-agent, logs), e dados operacionais inseridos pelo usuario.
+
+3. FINALIDADES
+Os dados podem ser utilizados para:
+- autenticacao e seguranca de conta;
+- prestacao e melhoria dos servicos;
+- suporte tecnico e atendimento;
+- cumprimento de obrigacoes legais e regulatarias;
+- prevencao a fraude e abuso.
+
+4. BASE LEGAL
+O tratamento ocorre conforme bases legais aplicaveis da LGPD, incluindo execucao de contrato, legitimo interesse, cumprimento de obrigacao legal e consentimento quando exigido.
+
+5. COMPARTILHAMENTO
+A Taskdun pode compartilhar dados com operadores e provedores de infraestrutura estritamente necessarios para prestacao do servico, observando confidencialidade e seguranca.
+
+6. RETENCAO E SEGURANCA
+Adotamos medidas tecnicas e administrativas para protecao de dados.
+Os dados sao retidos pelo periodo necessario as finalidades descritas e obrigacoes legais.
+
+7. DIREITOS DO TITULAR
+O titular pode solicitar confirmacao de tratamento, acesso, correcao, anonimizarcao, portabilidade e eliminacao, nos limites legais.
+
+8. CONTATO
+Para requisicoes de privacidade e direitos do titular:
+suporte@taskdun.com.br
+
+9. ATUALIZACOES
+Esta Politica pode ser atualizada periodicamente.
+Versoes vigentes serao disponibilizadas no processo de cadastro e acesso.

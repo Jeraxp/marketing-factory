@@ -1,0 +1,64 @@
+{
+  # (Opcional) coloque seu e-mail pra ACME/Let's Encrypt
+  # email voce@taskdun.com.br
+}
+
+app.taskdun.com.br {
+  reverse_proxy frontend:80
+}
+
+taskdun.com.br, www.taskdun.com.br {
+  reverse_proxy website:80
+}
+
+api.taskdun.com.br {
+  reverse_proxy backend:3000
+}
+
+# MVP Captação (Typebot)
+typebot.taskdun.com.br {
+  @legacyEmailSignIn path /api/auth/signin/email
+  rewrite @legacyEmailSignIn /api/auth/signin/nodemailer
+  reverse_proxy typebot-builder:3000
+}
+
+bot.taskdun.com.br {
+  reverse_proxy typebot-viewer:3000 {
+    flush_interval -1
+  }
+}
+
+# Storage (MinIO)
+storage.taskdun.com.br {
+  reverse_proxy minio:9000
+}
+
+minio.taskdun.com.br {
+  reverse_proxy minio:9001
+}
+
+# Task Talk (Chatwoot)
+tasktalk.taskdun.com.br {
+  # Permite embed do console no app (iframe)
+  header {
+    -X-Frame-Options
+    -Content-Security-Policy
+    Content-Security-Policy "frame-ancestors 'self' https://app.taskdun.com.br https://www.taskdun.com.br"
+  }
+  reverse_proxy chatwoot-rails:3000
+}
+
+# Automação (n8n)
+n8n.taskdun.com.br {
+  reverse_proxy n8n:5678
+}
+
+# WhatsApp (Evolution API)
+wa.taskdun.com.br {
+  reverse_proxy evolution-api:8080
+}
+
+# Webmail (Roundcube)
+webmail.taskdun.com.br {
+  reverse_proxy roundcube:80
+}

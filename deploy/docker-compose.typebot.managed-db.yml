@@ -1,0 +1,10 @@
+services:
+  typebot-builder:
+    depends_on:
+      - minio
+      - minio-init
+
+  typebot-viewer:
+    depends_on:
+      - minio
+      - minio-init

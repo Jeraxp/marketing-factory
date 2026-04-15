@@ -1,0 +1,11 @@
+node_modules
+npm-debug.log
+debug-*.json
+debug-*.js
+.env
+.env.*
+
+# large runtime output (mounted as volume in prod)
+data
+resultados_simbiose
+

@@ -1,0 +1,60 @@
+{
+    "success": true,
+    "cliente": {
+        "nome_empresa": "NOME DA EMPRESA/CLIENTE",
+        "segmento": "Mercado Alvo definido nas informações"
+    },
+    "pense": {
+        "data": {
+            "parte_i_carta_magna": {
+                "manifesto_marca": "Desenvolva um texto utilizando os fundamentos de sua base RAG para inspirar e motivar tanto o cliente, quanto as pessoas que tiverem contato com as mídias de campanha. O Manifesto da Marca é pequeno resumo sobre os pontos fortes do cliente que dão sentido e propósito ao negócio.",
+                "elemento_disruptivo": "Desenvolva um texto inspirador e cativante explicando como o Elemento Disruptivo irá afetar a estratégia e gerar destaque, diferenciação e proporcionar a entrada do cliente em um 'oceano azul'.",
+                "analise_mercado": {
+                    "oceano_vermelho": "Utilize as respostas para identificar o oceano vermelho do mercado em que o cliente está inserido e escreva de forma persuasiva sobre o tema e como ele vai influenciar na campanha.",
+                    "oceano_azul": "Desenvolva um texto inspirador e que possa destacar um posicionamento em que o cliente entenda que essa estratégia tem o potencial de fazer a concorrência ser irrelevante, usando as informações do cliente e baseando-se no livro de sua base RAG: A Estratégia do Oceano Azul."
+                }
+            },
+            "parte_ii_kit_execucao": {
+                "roteiro_video": {
+                    "titulo": "Título Criativo do Vídeo",
+                    "duracao": "Estimada (ex: 60-90 segundos)",
+                    "cena_abertura": "Sugestão resumida de como seria a cena ideal.",
+                    "dialogos": [
+                        "Roteiro escrito para ser gravado ou narrado pelo cliente a ser usado na campanha."
+                    ]
+                },
+                "cards_redes_sociais": {
+                    "card_1": {
+                        "tipo": "Dor",
+                        "headline": "O que será escrito na imagem (Headline do Card 1)",
+                        "copy": "Texto persuasivo e seguindo as práticas de copywriting e táticas de marketing de acordo com o gatilho DOR."
+                    },
+                    "card_2": {
+                        "tipo": "Elemento Disruptivo (E.D.)",
+                        "headline": "O que será escrito na imagem (Headline do Card 2)",
+                        "copy": "Texto persuasivo seguindo as práticas de copywriting e táticas de marketing destacando o Elemento Disruptivo."
+                    },
+                    "card_3": {
+                        "tipo": "Desarmando Objeções",
+                        "headline": "O que será escrito na imagem (Headline do Card 3)",
+                        "copy": "Texto persuasivo seguindo as práticas de copywriting e táticas de marketing de acordo com o gatilho para desarmar objeções."
+                    },
+                    "card_4": {
+                        "tipo": "CTA (Chamada para Ação)",
+                        "headline": "O que será escrito na imagem (Headline do Card 4)",
+                        "copy": "Texto persuasivo seguindo as práticas de copywriting e táticas de marketing que leve o lead a clicar, ou se cadastrar."
+                    }
+                }
+            },
+            "parte_iii_diretrizes_siah": {
+                "para_taskelangelo": {
+                    "emocao_chave": "Instruir resumidamente o Taskelangelo sobre a emoção central que a campanha tem como principal objetivo gerar e por quê.",
+                    "arquetipo_visual": "Sugira o arquétipo de marca de acordo com as informações do cliente e resuma a razão da escolha."
+                },
+                "para_nexus": {
+                    "objetivo_chatbot": "Explique resumidamente o papel que imagina para o chatbot na campanha e explique para o NEXUS o que ele tem como objetivo e como ele estará posicionado estrategicamente no funil desenhado."
+                }
+            }
+        }
+    }
+}

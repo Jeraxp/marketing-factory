@@ -1,0 +1,46 @@
+name: taskdun-blog
+
+services:
+  wordpress-db:
+    image: mariadb:11
+    container_name: taskdun-wordpress-db-1
+    restart: unless-stopped
+    command:
+      - --transaction-isolation=READ-COMMITTED
+      - --binlog-format=ROW
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+    env_file:
+      - ./wordpress.env
+    volumes:
+      - wordpress_db_data:/var/lib/mysql
+    networks:
+      - web
+
+  wordpress:
+    image: wordpress:php8.3-apache
+    container_name: taskdun-wordpress-1
+    restart: unless-stopped
+    depends_on:
+      - wordpress-db
+    env_file:
+      - ./wordpress.env
+    environment:
+      WORDPRESS_CONFIG_EXTRA: |
+        if (isset($$_SERVER['HTTP_X_FORWARDED_PROTO']) && $$_SERVER['HTTP_X_FORWARDED_PROTO'] === 'https') {
+          $$_SERVER['HTTPS'] = 'on';
+        }
+        define('FORCE_SSL_ADMIN', true);
+    volumes:
+      - wordpress_data:/var/www/html
+    networks:
+      - web
+
+volumes:
+  wordpress_data:
+  wordpress_db_data:
+
+networks:
+  web:
+    external: true
+    name: taskdun_web

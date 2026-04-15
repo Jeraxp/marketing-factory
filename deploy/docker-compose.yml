@@ -1,0 +1,159 @@
+name: taskdun
+
+services:
+  caddy:
+    image: caddy:2.8-alpine
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    networks:
+      - web
+
+  # --------------------------------------------------------------
+  # MinIO (S3 compat) - usado pelo Typebot para uploads
+  # --------------------------------------------------------------
+  minio:
+    image: minio/minio:latest
+    restart: unless-stopped
+    env_file:
+      - ./minio.env
+    command: server /data --console-address ":9001"
+    volumes:
+      - minio_data:/data
+    networks:
+      - web
+
+  minio-init:
+    image: minio/mc:latest
+    depends_on:
+      - minio
+    env_file:
+      - ./minio.env
+    entrypoint: ["/bin/sh","-lc"]
+    command: >
+      mc alias set local http://minio:9000 "$$MINIO_ROOT_USER" "$$MINIO_ROOT_PASSWORD" &&
+      mc mb -p local/typebot || true &&
+      mc anonymous set download local/typebot || true
+    networks:
+      - web
+
+  # --------------------------------------------------------------
+  # Mailpit (SMTP + Inbox web) - usado pelo Typebot para magic links
+  # --------------------------------------------------------------
+  mailpit:
+    image: axllent/mailpit:latest
+    restart: unless-stopped
+    ports:
+      - "8025:8025"
+    networks:
+      - web
+
+  # --------------------------------------------------------------
+  # Roundcube (Webmail)
+  # --------------------------------------------------------------
+  roundcube:
+    image: roundcube/roundcubemail:latest
+    restart: unless-stopped
+    environment:
+      - ROUNDCUBEMAIL_DEFAULT_HOST=ssl://mail.taskdun.com.br
+      - ROUNDCUBEMAIL_DEFAULT_PORT=993
+      - ROUNDCUBEMAIL_SMTP_SERVER=tls://mail.taskdun.com.br
+      - ROUNDCUBEMAIL_SMTP_PORT=587
+      - ROUNDCUBEMAIL_SKIN=elastic
+    volumes:
+      - roundcube_data:/var/roundcube
+    networks:
+      - web
+
+  backend:
+    build:
+      context: ../backend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    env_file:
+      - ../backend/.env
+      - ../backend/.env.taila
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+    volumes:
+      # Compat: alguns serviços procuram prompts em /prompts
+      - ../backend/prompts:/prompts:ro
+      - backend_data:/app/data
+      - backend_results:/app/resultados_simbiose
+    networks:
+      - web
+
+  frontend:
+    build:
+      context: ../frontend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    networks:
+      - web
+
+  website:
+    build:
+      context: ../website
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    networks:
+      - web
+
+  # --------------------------------------------------------------
+  # Typebot (self-host)
+  # --------------------------------------------------------------
+  typebot-db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      - POSTGRES_DB=typebot
+      - POSTGRES_USER=typebot
+      - POSTGRES_PASSWORD=${TYPEBOT_POSTGRES_PASSWORD:-typebot_password_change_me}
+    volumes:
+      - typebot_db_data:/var/lib/postgresql/data
+    networks:
+      - web
+
+  typebot-builder:
+    image: baptistearno/typebot-builder:latest
+    restart: unless-stopped
+    env_file:
+      - ./typebot.env
+    depends_on:
+      - typebot-db
+      - minio
+      - minio-init
+    networks:
+      - web
+
+  typebot-viewer:
+    image: baptistearno/typebot-viewer:latest
+    restart: unless-stopped
+    env_file:
+      - ./typebot.env
+    depends_on:
+      - typebot-db
+      - minio
+      - minio-init
+    networks:
+      - web
+
+networks:
+  web:
+    driver: bridge
+
+volumes:
+  caddy_data:
+  caddy_config:
+  backend_data:
+  backend_results:
+  minio_data:
+  typebot_db_data:
+  roundcube_data:
+
