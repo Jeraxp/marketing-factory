@@ -1,16 +1,27 @@
 {
-  "name": "taskdun_mvp",
+  "name": "marketing-factory",
   "version": "1.0.0",
-  "description": "",
+  "private": true,
+  "description": "Taskdun Marketing Factory core repository",
   "main": "create_taskdun_pitch_deck.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev:backend": "npm --prefix backend start",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "test": "echo \"No root tests configured\" && exit 0"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Jeraxp/marketing-factory.git"
   },
-  "keywords": [],
+  "keywords": [
+    "taskdun",
+    "marketing",
+    "campaigns",
+    "ai",
+    "launcher",
+    "analytics"
+  ],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
